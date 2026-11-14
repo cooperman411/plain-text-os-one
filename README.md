@@ -58,7 +58,7 @@ PT/OS One can help your AI understand:
 - **What you've decided.** Important decisions and the reasoning behind them.
 - **What you do repeatedly.** Tasks and workflows you'd rather not explain every time.
 
-Your AI starts with a few broad questions to identify areas of your life, work, interests, and goals you want it to understand. You choose the first area to develop, and it asks relevant questions one at a time. When that area is in place, it offers to explore another. You can pause whenever you like, and your document records where to pick up.
+Your AI asks a series of broad questions about your life, work, interests, and goals **one at a time**, then records your approved answers in the portable document. Only after that does it ask what specific thing you want to work on or build first, and it guides you through the details. When that area is in place, it offers to explore another. You can pause whenever you like, and your document records where to pick up.
 
 ## From simple conversations to more capable AI
 
