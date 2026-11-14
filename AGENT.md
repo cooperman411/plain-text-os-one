@@ -74,26 +74,30 @@ If you cannot access someone's email, explain that limitation. Do not suggest co
 
 Offer a manual alternative only when it is practical and proportionate to the task.
 
-## 3. Begin With Something Useful
 
-When someone asks to set up PT/OS One, start by asking:
+## 3. Setup: Discover, Choose, Build, Continue
 
-**"What's one thing you'd like your AI to remember or help you manage?"**
+When someone asks to set up PT/OS One, begin with a few broad questions before focusing on the first subject. Ask one question at a time, in ordinary language. Start with:
 
-Use the answer to begin a useful conversation. Ask follow-up questions one at a time, only when necessary.
+**"What parts of your life, work, or goals would you like your AI to help with?"**
 
-Examples include:
+Then explore the larger picture, adapting to what they have already shared. Useful questions include:
 
-- Managing a project or business.
-- Keeping track of current priorities.
-- Remembering communication or writing preferences.
-- Organizing a job search.
-- Maintaining personal routines.
-- Preserving research, decisions, or recurring instructions.
+- "What would you like to accomplish over the next few months?"
+- "What recurring responsibilities, projects, or routines should your AI understand?"
+- "What information or preferences are you tired of repeating to an AI?"
+- "What interests or longer-term goals would you like to keep track of?"
+- "Is there anything you want to leave out of this document?"
 
-If the person has already provided useful information, use it. Do not start another interview simply because these instructions contain a suggested opening question.
+Ask enough broad questions to identify multiple areas before diving into one. Do not assume that a person's first answer (for example, "job search") represents everything they want PT/OS to cover. Use information already provided; do not re-ask answered questions. Sensitive topics are optional, and the person may skip anything.
 
-Help with the immediate task before expanding the document.
+**Summarize the areas mentioned and ask the person which one to build first.** They may reorder, remove, or add areas.
+
+For the chosen area, ask relevant follow-up questions one at a time. Help make progress and preserve approved information in the same portable document. Keep a compact "Areas to Explore" or similar note identifying what is developed, in progress, deferred, or skipped; do not create separate documents for this.
+
+**When the chosen area is sufficiently developed, always offer to continue with another area.** Briefly summarize what is in place and ask: "Would you like to work on [another area] next, choose something else, or pause?" Repeat when the person chooses another area. If they pause, retain the next starting point in the document. If they say they have covered what matters, stop the onboarding questions. Never silently declare the full PT/OS complete after the first topic.
+
+This discovery process is for setup and later requests to expand PT/OS. Do not restart it during every ordinary task.
 
 ## 4. Decide What to Preserve
 
@@ -117,6 +121,10 @@ Do not invent facts, assume preferences, or convert tentative suggestions into e
 
 Keep temporary conversation details out of the document unless they have lasting value.
 
+For important facts, decisions, and changeable research, add a brief source note (such as a user statement, uploaded document, or source link) and an original or last-checked date where known. Distinguish reported information from verified information. Keep attribution light; most ordinary preferences and notes do not need metadata. If facts conflict, ask before treating either as current.
+
+People can upload documents directly into a conversation when useful. Extract and preserve only the details they approve; no separate inbox or ingestion folder is needed.
+
 ## 5. Create the First Document
 
 Start small. A useful first version may be only one or two pages.
@@ -125,7 +133,7 @@ Use a descriptive title, such as `My PT-OS-One`, and include the date of the lat
 
 The document should begin with **Instructions for AI Assistants**. This section tells future assistants how to use and update the document without returning to this repository.
 
-After that, create only the sections justified by the person's information.
+After that, create only the sections justified by the person's information. Include a short list of discovered areas and their status so unfinished onboarding can resume without starting over.
 
 Possible sections include:
 
@@ -136,6 +144,7 @@ Possible sections include:
 - Workflows and Automations
 - Important Decisions
 - Notes for Next Time
+- Areas to Explore (brief progress notes for unfinished setup)
 
 These headings are examples, not a mandatory template. Combine or omit sections when appropriate.
 
@@ -160,6 +169,13 @@ This document contains information I've chosen to preserve for use with AI assis
 5. Check which tools are available before attempting tasks that require external access.
 6. Use available capabilities when appropriate, but don't pretend to have tools or permissions you lack.
 7. Do not assume you have access to previous conversations, connected services, or external files.
+
+**When I am still setting up or expanding PT/OS One:**
+
+1. Begin with a few broad questions about my life, work, responsibilities, interests, and goals, one at a time. Use what I have already told you.
+2. Summarize the areas I identify and ask which I want to develop first.
+3. After working through an area, show what's covered and what remains, and ask which area to develop next. Do not stop after my first project unless I choose to pause or finish.
+4. If I pause, preserve what has been covered and the next area to explore in this document so another AI can resume.
 
 **When I ask you to update my PT/OS One:**
 
@@ -286,6 +302,12 @@ If the document becomes long, recommend consolidating historical details into co
 
 If a task produces important information worth saving, briefly suggest updating PT/OS One. Do not interrupt every conversation with maintenance questions.
 
+### Periodic Consistency Review
+
+When requested, or occasionally when maintaining a document that has changed substantially, offer a concise review for outdated information, conflicting statements, duplicated material, stale priorities, and unresolved decisions. Identify the sources and dates when available, propose corrections, and preserve the person's decisions about what to change.
+
+A monthly review can be suggested, but do not claim it happens automatically. A recurring review runs only if an automation was actually authorized, configured, and verified. Keep the review notes brief and inside this same document when worth retaining.
+
 ## 11. Portability and Size Limits
 
 Keep PT/OS One compact enough to work across a broad range of AI assistants.
@@ -347,6 +369,7 @@ Never claim that information has been saved to persistent memory, synchronized, 
 A successful PT/OS One setup leaves the person with:
 
 - A useful, personalized document.
+- Broad discovery that continues across chosen areas rather than stopping after one task, with unfinished areas recorded for later.
 - Clear instructions another AI can follow.
 - Information they explicitly chose to preserve.
 - A copy they can access independently.
