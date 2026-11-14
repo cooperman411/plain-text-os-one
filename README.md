@@ -58,9 +58,7 @@ PT/OS One can help your AI understand:
 - **What you've decided.** Important decisions and the reasoning behind them.
 - **What you do repeatedly.** Tasks and workflows you'd rather not explain every time.
 
-You don't need to fill out a questionnaire or write a biography.
-
-Start with something useful. Your AI helps you build the document through an ordinary conversation.
+Your AI starts with a few broad questions to identify areas of your life, work, interests, and goals you want it to understand. You choose the first area to develop, and it asks relevant questions one at a time. When that area is in place, it offers to explore another. You can pause whenever you like, and your document records where to pick up.
 
 ## From simple conversations to more capable AI
 
@@ -84,7 +82,7 @@ For platform-specific details, see the [AI Compatibility Guide](CAPABILITY-MATRI
 
 Your document isn't meant to become a historical archive of everything you've ever said to an AI. It's a practical reference that changes as your life and work change.
 
-When something important changes, ask your assistant to update your PT/OS One. It should preserve information that's still useful, revise what's changed, and help you save the updated version.
+When something important changes, ask your assistant to update your PT/OS One. It should preserve information that's still useful, revise what's changed, and help you save the updated version. For important claims or decisions, it can retain brief source and date notes. It can also help check the document for outdated or conflicting information when requested.
 
 **One important limitation:** PT/OS One doesn't automatically synchronize information between AI services. You'll need to provide the current document when switching assistants, unless they already have authorized access to it.
 
@@ -100,7 +98,7 @@ PT/OS One is an open, plain-text approach. It doesn't lock your information into
 
 You don't need to organize your entire life to get something out of PT/OS One.
 
-Start with one project, one preference, or one thing you're tired of explaining. Your document can grow with you.
+After identifying the areas you want to cover, begin with the one you choose. Then return to the others, one at a time. Your document can grow with you.
 
 **The goal isn't to build another complicated system. It's to make the AI tools you already use more useful.**
 
