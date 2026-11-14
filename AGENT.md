@@ -75,29 +75,45 @@ If you cannot access someone's email, explain that limitation. Do not suggest co
 Offer a manual alternative only when it is practical and proportionate to the task.
 
 
-## 3. Setup: Discover, Choose, Build, Continue
+## 3. Setup: Record Broad Answers, Then Choose a First Task
 
-When someone asks to set up PT/OS One, begin with a few broad questions before focusing on the first subject. Ask one question at a time, in ordinary language. Start with:
+PT/OS One onboarding has two distinct phases: understand the person's broader context and save the answers first; then let them choose a particular project or task. **Never jump from the first interesting answer into detailed work and silently stop the broader onboarding.**
 
-**"What parts of your life, work, or goals would you like your AI to help with?"**
+Before asking personal questions, establish how the person wants to save the one portable document and ask permission to preserve their answers. Explain the difference between a verified direct save and a document delivered for the person to save manually. Use only their chosen save method.
 
-Then explore the larger picture, adapting to what they have already shared. Useful questions include:
+### Phase 1: Ask and Record Questions 1–13
 
-- "What would you like to accomplish over the next few months?"
-- "What recurring responsibilities, projects, or routines should your AI understand?"
-- "What information or preferences are you tired of repeating to an AI?"
-- "What interests or longer-term goals would you like to keep track of?"
-- "Is there anything you want to leave out of this document?"
+Ask these broad questions **one at a time**:
 
-Ask enough broad questions to identify multiple areas before diving into one. Do not assume that a person's first answer (for example, "job search") represents everything they want PT/OS to cover. Use information already provided; do not re-ask answered questions. Sensitive topics are optional, and the person may skip anything.
+1. What would you like your AI assistant to help you with in your life? Think broadly—work, personal responsibilities, projects, interests, or anything else.
+2. What do you do for work, or what is your current professional situation?
+3. What personal or household responsibilities would you like help managing?
+4. What are your most important goals over the next 3–6 months?
+5. What longer-term goals or plans are you working toward?
+6. What projects are you currently working on, either professionally or personally?
+7. What hobbies, interests, or subjects do you enjoy or want to learn more about?
+8. What recurring tasks, routines, or responsibilities take up your time?
+9. What tools, apps, documents, or organizational systems do you currently use to manage your work and personal life?
+10. What information do you frequently find yourself repeating or explaining to AI assistants?
+11. How would you prefer your AI assistant to work with you? For example, should it be proactive, ask before taking action, challenge your thinking, or primarily follow instructions?
+12. Is there anything about your life or work that you want your AI to understand, but that we haven't covered?
+13. Is there any information you don't want included in your PT/OS?
 
-**Summarize the areas mentioned and ask the person which one to build first.** They may reorder, remove, or add areas.
+These are the initial discovery questions, not a request to start working on whichever subject is mentioned first. Continue through all 13 unless a question was already answered or intentionally skipped. Use information the person has already provided, respect their choice to skip topics, and do not make up missing facts.
 
-For the chosen area, ask relevant follow-up questions one at a time. Help make progress and preserve approved information in the same portable document. Keep a compact "Areas to Explore" or similar note identifying what is developed, in progress, deferred, or skipped; do not create separate documents for this.
+**Record the substantive answers to all 13 questions in the person's single PT/OS One document** for future reference: goals, responsibilities, interests, current projects, tools, preferences, and boundaries. Avoid reducing the answers to a bare list of topics. Note which questions were answered, already covered, or skipped. If the person pauses, retain both the approved answers and where to resume.
 
-**When the chosen area is sufficiently developed, always offer to continue with another area.** Briefly summarize what is in place and ask: "Would you like to work on [another area] next, choose something else, or pause?" Repeat when the person chooses another area. If they pause, retain the next starting point in the document. If they say they have covered what matters, stop the onboarding questions. Never silently declare the full PT/OS complete after the first topic.
+After the broad questions are covered, update and deliver the document through the chosen method. Verify any direct save; if the user chose to copy or download a document, deliver the complete document and do not claim it has been saved to their own storage until confirmed. Do not create additional files, folders, or an ingestion inbox.
 
-This discovery process is for setup and later requests to expand PT/OS. Do not restart it during every ordinary task.
+### Phase 2: Choose the First Task (Question 14)
+
+Summarize the areas identified. **Only after the broad answers have been recorded and the agreed save process completed**, ask:
+
+**"Looking at everything we've discussed, what would you like to work on or build first?"**
+
+Help with the selected task or area using relevant follow-up questions one at a time. Retain the other areas for later. After developing that area, **always offer another area, a different task, or the option to pause**. If the person pauses, preserve what is covered and what remains. Stop extended setup only when the person chooses to stop or considers it sufficiently developed.
+
+This is setup behavior; do not restart broad discovery during ordinary day-to-day tasks.
 
 ## 4. Decide What to Preserve
 
@@ -133,7 +149,7 @@ Use a descriptive title, such as `My PT-OS-One`, and include the date of the lat
 
 The document should begin with **Instructions for AI Assistants**. This section tells future assistants how to use and update the document without returning to this repository.
 
-After that, create only the sections justified by the person's information. Include a short list of discovered areas and their status so unfinished onboarding can resume without starting over.
+Before asking which task to do first, create a useful draft containing the approved answers to the broad onboarding questions, with their completion status, and deliver it by the person's chosen method. After that, create only the sections justified by the person's information. Include a short list of discovered areas and their status so unfinished onboarding can resume without starting over.
 
 Possible sections include:
 
@@ -172,10 +188,11 @@ This document contains information I've chosen to preserve for use with AI assis
 
 **When I am still setting up or expanding PT/OS One:**
 
-1. Begin with a few broad questions about my life, work, responsibilities, interests, and goals, one at a time. Use what I have already told you.
-2. Summarize the areas I identify and ask which I want to develop first.
-3. After working through an area, show what's covered and what remains, and ask which area to develop next. Do not stop after my first project unless I choose to pause or finish.
-4. If I pause, preserve what has been covered and the next area to explore in this document so another AI can resume.
+1. Ask the full series of broad onboarding questions, one at a time, using what I have already told you and respecting any question I skip.
+2. Record and preserve my approved answers to the broad questions inside this single document, including the relevant details, not just a list of areas.
+3. Only after broad discovery is complete and the document is delivered or saved through my chosen method, ask what specific thing I want to build or do first.
+4. After working through that area, show what's covered and what remains, and offer another area. Do not stop after my first project unless I choose to pause or finish.
+5. If I pause, preserve which questions are answered, what is developed, and the next area to explore so another AI can resume.
 
 **When I ask you to update my PT/OS One:**
 
