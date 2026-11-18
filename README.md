@@ -24,6 +24,10 @@ Your AI should still be able to guide you through setup. Choose how you want to 
 
 Once you've created your personal document, you won't need `AGENT.md` for ordinary use. Your document contains the instructions another AI needs to understand and maintain it.
 
+## Using a local copy
+
+You can use the **Start** prompt without installing anything. If your AI cannot open GitHub, choose **Code → Download ZIP** and provide `AGENT.md` to your AI. Save the personal document your AI creates in the location you choose. The public starter files remain unchanged.
+
 ## Stop starting from scratch with AI.
 
 You've told your AI how you like things written. You've explained what you're working on, what matters to you, and how you prefer to get things done.
@@ -121,5 +125,6 @@ Your private PT/OS documents and your own original information are not automatic
 - [AI Social Publishing for Muse](https://github.com/cooperman411/ai-social-publishing)
 - [Hotel Group Sourcing Skill](https://github.com/cooperman411/hotel-group-rfp)
 - [Hotel Revenue Management Toolkit](https://github.com/cooperman411/hotel-revenue-management)
+- [Job Search Simplified](https://github.com/cooperman411/job-search-simplified)
 - [PT/OS One](https://github.com/cooperman411/plain-text-os-one)
 - [PT/OS Workspace](https://github.com/cooperman411/plain-text-os)
