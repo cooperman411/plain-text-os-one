@@ -61,7 +61,7 @@ If the assistant cannot read the GitHub URL, open [AGENT.md](AGENT.md), copy its
 1. Give the assistant your current PT/OS One document, unless it already has verified access to that exact copy.
 2. Explain what changed and ask for the document to be updated.
 3. Have the assistant return the **complete revised document**, either as text you can save or as a downloadable file.
-4. Keep the updated version as your master copy. Check that important sections were not lost.
+4. Keep the updated version as your master copy. Check that important sections were not lost and that you are not replacing a newer revision. Keep an editable text master; a PDF is optional.
 
 An assistant with suitable file tools can sometimes edit the master directly. It must verify that the save succeeded. **A new chat, a Project, an uploaded file, or an AI's own memory is not automatic synchronization across providers.**
 
@@ -78,7 +78,7 @@ An assistant with suitable file tools can sometimes edit the master directly. It
 
 Before relying on a new AI, give it your current document and ask it to summarize one or two priorities from it. Then ask for a small change and request the complete revised document. If it cannot reliably read or return the full document, use a smaller version or a different assistant for maintenance.
 
-For advanced features, test the specific action and verify the result. Never assume a tool exists because another version of that AI offers it.
+For advanced features, test the specific action and verify the result. No advanced feature is required. When moving to Workspace, pass its persistent storage test first; keep the original document until the new master is verified. Never assume a tool exists because another version of that AI offers it.
 
 ## Sources and updates
 

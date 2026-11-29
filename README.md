@@ -1,15 +1,16 @@
 # PT/OS One
 
-**Your personal AI operating framework in plain text. As simple as it gets.**
+**Your personal AI operating system. Built around you.**
 
-Paste it into an AI conversation or upload it where supported. It helps that AI understand how you work and what you've decided, with no file tools or setup. You own it and control what's in it, and you can take it to a different AI assistant without starting over.
+Paste it into an AI conversation or upload it where supported. It helps that AI understand how you work and what you've decided, without requiring file-management tools or a technical setup. You own it and control what's in it, and you can take it to a different AI assistant without starting over.
 
 ## Start
 
 Paste this prompt into your AI assistant.
 
 ```text
-Help me set up PT/OS One using https://github.com/cooperman411/plain-text-os-one. Read the README.md and AGENT.md files as references, then walk me through creating my own personal AI document. Ask how I want to save it and use that method. Keep it simple and ask me one question at a time.
+Help me set up PT/OS One. Read this public repository for instructions only, ask how I want to save my document, and guide me one question at a time:
+https://github.com/cooperman411/plain-text-os-one
 ```
 
 **That's it.** If your AI can open the repository, it should guide you through creating and saving your document.
@@ -46,12 +47,12 @@ No special software. No complicated setup. No subscription required.
 
 ## Which PT/OS Version Should You Use?
 
-PT/OS comes in two versions:
+PT/OS is one product with two editions:
 
 - **PT/OS One (this repository):** One portable document you can paste into an AI conversation or upload where supported. No file-management tools are required.
 - **[PT/OS Workspace](https://github.com/cooperman411/plain-text-os):** An AI-managed collection of files for ongoing projects, priorities, and workflows. Your AI needs access to persistent storage where it can read and update files.
 
-Choose the version that fits how you use AI. Neither requires you to start with the other.
+Choose the edition that fits how you want to store and maintain your information. Neither is a prerequisite for the other, and either can use advanced AI tools when available. You can ask your AI to move between editions, keeping your original as a backup and choosing one master copy.
 
 ## What can you do with it?
 
@@ -90,6 +91,10 @@ When something important changes, ask your assistant to update your PT/OS One. I
 
 **One important limitation:** PT/OS One doesn't automatically synchronize information between AI services. You'll need to provide the current document when switching assistants, unless they already have authorized access to it.
 
+## Using it day to day
+
+Try asking "Continue my project," "What needs my attention?" or "Update my PT/OS One with this decision." If useful, record where current information lives and the next step on unfinished work. Your AI should check authorized sources when available and distinguish those results from old notes. No dashboard, integrations, or daily maintenance routine is required.
+
 ## Your information stays under your control
 
 You decide what goes into your document, where to keep it, and which AI services can read it.
@@ -102,13 +107,15 @@ PT/OS One is an open, plain-text approach. It doesn't lock your information into
 
 You don't need to organize your entire life to get something out of PT/OS One.
 
-After identifying the areas you want to cover, begin with the one you choose. Then return to the others, one at a time. Your document can grow with you.
+After identifying the areas you want to cover, begin with the one you choose. Then return to the others, one at a time. Your document can grow with you, but keep it small enough to paste into your preferred AI. You don't need to record everything.
 
 **The goal isn't to build another complicated system. It's to make the AI tools you already use more useful.**
 
 ## Help improve PT/OS One
 
 Found something confusing or broken? Have an idea for making it simpler? Read [CONTRIBUTING.md](CONTRIBUTING.md) to report a problem, suggest a change, or contribute an edit. You don't need to know how to code.
+
+Some optional operational ideas were inspired by [a-makelky's binder gist](https://gist.github.com/a-makelky/c8a4ed34b02649d62050061c3d6664eb), adapted to PT/OS's flexible approach.
 
 ## License
 
