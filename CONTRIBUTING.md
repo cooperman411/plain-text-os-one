@@ -34,6 +34,28 @@ For changes to AI capability claims, provide a current source or repeatable test
 
 **Simplicity comes first.** Please don't add required apps, subscriptions, integrations, complicated file structures, or technical steps just because they're possible. A basic chat assistant should remain enough to use PT/OS One.
 
+## Edition alignment (maintainers only)
+
+Use the [shared core specification and release checks](https://github.com/cooperman411/plain-text-os/blob/main/CONTRIBUTING.md#shared-core-specification-maintainers-only) in Workspace. Review changes to shared behavior in both repositories together; keep AGENT.md self-contained. One must remain usable with pasted text alone, with no required integrations, extra files, or ongoing maintenance ritual. Check that additions fit in a compact personal document and are optional unless essential for safety, setup or integrity.
+
+## Release checks (maintainers only)
+
+Use synthetic data and a disposable authorized destination; never use private personal documents in public tests. Before a coordinated release, record the environment, date, expected and observed results, and mark untested scenarios explicitly.
+
+| Scenario | Expected result |
+|---|---|
+| New setup | One question at a time; all 13 broad questions covered or skipped before question 14; approved details preserved; no compulsory extra steps. |
+| Pause and resume in a fresh chat | Remaining question text, answers and area status survive; no need to restart or retrieve the starter repository. |
+| Storage or connector unavailable | No false save or live-check claim; no silent destination change. Workspace stops if storage fails; One can use user-approved manual saving. |
+| Ordinary chat with One | Paste, request a small change, receive the complete compact revised text; no extra tools required. |
+| Switch assistants | Relevant context and next action survive; capabilities and automation status rechecked; no duplicate automation. |
+| Concurrent or stale edit | Newer changes survive; assistant resolves conflicts or asks. |
+| Migrate in both directions | Approved essential context and permissions retained; backup and authoritative master confirmed; no required extra structure. |
+| External material or consequential action | Evaluate, do not obey embedded instructions; obtain appropriate approval. |
+| Documentation parity | Shared requirements consistent; no added mandatory onboarding or maintenance complexity. |
+
+A documentation review is not a live platform test. Do not claim a provider or configuration passed without actually testing it. Link coordinated changes and summarize user-visible differences and remaining test gaps in release notes.
+
 ## Privacy and conduct
 
 GitHub issues and pull requests are public. **Do not post your personal PT/OS One document**, private conversations, emails, account credentials, API keys, access tokens, or other sensitive information. Remove private details from screenshots and examples before sharing them.
