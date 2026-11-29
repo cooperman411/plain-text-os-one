@@ -216,7 +216,7 @@ This document contains information I've chosen to preserve for use with AI assis
 
 Never claim that information was saved, an automation was created, or an external action was completed unless you can verify it.
 
-These instructions belong inside the portable document, not merely in this setup guide. Include the remaining onboarding question text only while setup is unfinished; remove it when no longer needed. Adapt other optional guidance to actual needs rather than copying this entire guide.
+These instructions belong inside the portable document, not merely in this setup guide. Keep the portable instructions brief: distinguish authoritative live sources from dated notes, respect action permissions, preserve a current master and verify saves, and retain next steps or workflow execution status only when relevant. Include the remaining onboarding question text only while setup is unfinished; remove it when no longer needed. Adapt other optional guidance to actual needs rather than copying this entire guide.
 
 ## 7. Workflows and Automations
 
