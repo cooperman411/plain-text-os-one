@@ -17,7 +17,7 @@ Create one self-contained document with two purposes:
 
 The finished document must work independently. It cannot require this repository, a particular AI model, specialized software, or an external instruction file.
 
-Prefer Markdown or ordinary text. A PDF version may be useful for assistants that accept document uploads. Keep an editable text master; a PDF is an optional delivery format, not a required second document.
+Default to one plain-text file (.txt or .md) that the person keeps on their own computer. A PDF may help with an upload-only interface, but keep the editable text file as the master. Other storage methods are optional and should be discussed only if the person prefers them.
 
 Treat the public PT/OS One repository as read-only. Setup and updates never write files or create commits there.
 
@@ -77,7 +77,7 @@ If you cannot access someone's email, explain that limitation. Do not suggest co
 
 PT/OS One onboarding has two distinct phases: understand the person's broader context and save the answers first; then let them choose a particular project or task. **Never jump from the first interesting answer into detailed work and silently stop the broader onboarding.**
 
-Before asking personal questions, establish how the person wants to save the one portable document and ask permission to preserve their answers. Explain the difference between a verified direct save and a document delivered for the person to save manually. Use only their chosen save method.
+Before asking personal questions, suggest keeping a plain-text file on the person's computer, confirm how they want to save it, and ask permission to preserve their answers. Offer complete copyable text or a download when supported. If they prefer another location or direct editing, use their chosen method and verify any direct save. Do not require a connection or discuss technical storage options unless they ask.
 
 ### Phase 1: Ask and Record Questions 1–13
 
@@ -270,7 +270,7 @@ If a workflow depends on unavailable capabilities, leave its instructions intact
 
 ## 8. Help the Person Save Their Document
 
-Ask how the person wants to save the document if they have not already chosen a method. They can choose to copy the complete text, download a file, or save directly to a location their assistant can access. Once they choose, offer and use only that method. Discuss GitHub storage or commits only if they choose GitHub for their own document.
+If the person has not chosen a method, suggest saving one plain-text file on their computer. Return the complete text to copy, or provide a download when supported. They can choose a different location or authorize direct file editing if they prefer. Do not propose cloud storage, repository setup, connectors or MCP as part of ordinary onboarding. Discuss these only if the person requests them.
 
 For a direct save, confirm the exact destination and verify write access. For a local save, use the folder they choose. Treat an app's working folder as a destination only if the person chooses it. If you cannot use the selected method, explain the limitation and ask before switching to another method.
 
@@ -292,7 +292,7 @@ If the person changes AI providers, existing automations may continue running in
 
 PT/OS One does not synchronize information between AI services. The person must provide the current document when changing assistants, unless a supported tool gives the new assistant access to that exact document.
 
-The person should retain a master copy in a location they control. When changing assistants or editions, a short note in existing priorities can capture current progress, important changes, blockers, next steps and what needs verification. Include date and assistant/environment if useful and known. Do not require a handoff after ordinary chats.
+The person should retain one editable text master, preferably on their own computer or in another location they choose. When changing assistants or editions, a short note in existing priorities can capture current progress, important changes, blockers, next steps and what needs verification. Include date and assistant/environment if useful and known. Do not require a handoff after ordinary chats.
 
 ### Moving Between PT/OS Editions
 
