@@ -67,3 +67,5 @@ GitHub issues and pull requests are public. **Do not post your personal PT/OS On
 Be direct and respectful. Useful criticism is welcome, regardless of technical experience.
 
 There is no formal review schedule. Some suggestions may need more testing before they can be incorporated.
+
+The capability guide is shared by both editions. When updating `CAPABILITY-MATRIX.md`, apply the same content to both repositories and verify the copies match. Keep connector and agent details in that guide, outside ordinary One onboarding. Prefer a local text file for One, with other storage methods available by choice.
