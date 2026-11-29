@@ -1,6 +1,6 @@
 # PT/OS One
 
-PT/OS One gives you a single document that you can use with different AI assistants. It contains your preferences, projects, priorities, decisions and instructions for recurring work. Keep a copy of it and paste it into a new AI conversation, or upload it if the AI supports document uploads.
+PT/OS One gives you a single document that you can use with different AI assistants. It contains your preferences, projects, priorities, decisions and instructions for recurring work. Keep it as a plain-text file on your computer. Paste its contents into a new AI conversation, or upload it if the AI supports that file format.
 
 PT/OS stands for Plain Text Operating System. The idea is to spend less time explaining the same things to AI. You decide what goes into the document and where to save it.
 
@@ -13,11 +13,11 @@ Help me set up PT/OS One. Read this public repository for instructions only, ask
 https://github.com/cooperman411/plain-text-os-one
 ```
 
-Your AI will ask how you want to save the document. It will then ask questions about your life, work, interests and goals, one at a time. It records the answers you approve and helps you choose what to work on first. You can pause and pick up where you left off.
+Your AI will suggest keeping a text file on your computer and confirm how you want to save it. It will then ask questions about your life, work, interests and goals, one at a time. It records the answers you approve and helps you choose what to work on first. You can pause and pick up where you left off.
 
 If your AI can't open the link, copy the contents of [AGENT.md](AGENT.md) into the conversation and ask it to help you get started. You can also download the repository using **Code > Download ZIP** and provide the file to your AI.
 
-Save the document in a location you choose. If the AI can't save it there, it should explain the problem. You can choose to copy the complete text or download a file instead. Once you have your own document, you no longer need the setup guide.
+Save the document on your computer as a .txt or .md file. Your AI can give you the complete text to copy or a file to download. You can choose another storage location if you prefer. Once you have your document, you no longer need the setup guide.
 
 ## Which Edition Should You Use?
 
@@ -37,7 +37,7 @@ A few pages may be enough. Include the information that helps your AI do useful 
 
 Develop one area at a time. If you need help writing a resume, planning a trip or organizing a project, start there. Add other areas when they become useful.
 
-Keep the document short enough to paste into the AI you prefer. Plain text is the most portable format. Keep an editable master copy even if you use a PDF for uploads.
+Keep the document short enough to paste into the AI you prefer. A plain-text file is usually all you need. Keep it as your master copy even if you use a PDF for uploads.
 
 ## Using PT/OS One
 
@@ -45,7 +45,7 @@ Give your AI the current document when you start a new conversation or switch as
 
 Some AI assistants can also search email, work with calendars, update files or run scheduled tasks. Those capabilities depend on the tools and permissions available in your account. Your AI should explain what it can't do. You can use PT/OS One without those connections or a subscription to a particular AI service.
 
-When something changes, ask your AI to update the document. It should keep useful information, revise what has changed and check for conflicting details. For important facts or decisions, it can record the source and date. Ask for the complete revised document or a verified direct save, using the method you agreed on.
+When something changes, ask your AI to update the document. It should keep useful information, revise what has changed and check for conflicting details. For important facts or decisions, it can record the source and date. Ask for the complete revised text and save it in your master file. If you've chosen direct editing instead, have your AI verify the save.
 
 Keep the latest copy. AI services don't automatically synchronize their memories or your document with each other.
 
@@ -56,7 +56,7 @@ You control the document and choose which AI services can read it. Keep a backup
 ## Documentation and Contributions
 
 - [AGENT.md](AGENT.md): Instructions for your AI during setup and maintenance.
-- [AI Compatibility Guide](CAPABILITY-MATRIX.md): What different AI tools can do and how to check their capabilities.
+- [AI Compatibility Guide](CAPABILITY-MATRIX.md): Optional reference for both editions. You do not need connectors or file-management tools to use One.
 - [Contributing](CONTRIBUTING.md): How to report problems or suggest changes.
 
 If something doesn't work, [open a GitHub issue](https://github.com/cooperman411/plain-text-os-one/issues). Explain which AI you used, what you tried and what happened. You don't need to know how to code. Keep private information out of public issues.
